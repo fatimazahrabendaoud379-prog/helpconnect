@@ -1231,3 +1231,13 @@ a {
     grid-template-columns: 1fr;
   }
 }
+/* Dashboard blue background */
+.dashboard {
+  background: #f0f7fc !important;
+}
+
+.dashboard .dashboard-stat,
+.dashboard .dashboard-progress,
+.dashboard .dashboard-table-section {
+  background: #ffffff;
+}
