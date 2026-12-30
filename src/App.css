@@ -1192,3 +1192,42 @@ a {
     min-width: 190px;
   }
 }
+/* DASHBOARD FIX */
+
+.dashboard .dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.dashboard .dashboard-stat {
+  background: var(--white);
+  padding: 25px;
+  text-align: center;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  min-width: 0;
+}
+
+.dashboard .dashboard-stat h3 {
+  font-size: 30px;
+  color: var(--blue);
+  margin-bottom: 8px;
+}
+
+.dashboard .dashboard-stat p {
+  color: var(--text);
+}
+
+@media (max-width: 900px) {
+  .dashboard .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+}
