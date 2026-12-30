@@ -8,6 +8,7 @@ function Navbar() {
       <div className="nav-links">
         <a href="#home">Home</a>
         <a href="#opportunities">Opportunities</a>
+        <a href="#dashboard">Dashboard</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </div>
